@@ -73,7 +73,7 @@ export default function ClientCanvas({ useLocalStorage = true, roomName = "free"
 
 
     function sendDrawingToSocket(value: IDrawShapes) {
-        console.log("what shape it is : ", value);
+        // console.log("what shape it is : ", value);
         wsRef.current?.send(JSON.stringify({
             type: "canvas_drawing",
             payload: {

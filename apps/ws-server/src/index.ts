@@ -117,7 +117,7 @@ wss.on("connection", async(socket, request)=>{
                     throw new Error("user not joined any room");
                 }
 
-                console.log("value getting in canvas_drawing type: ", result.data);
+                // console.log("value getting in canvas_drawing type: ", result.data);
 
                 return allSockets.get(slug)?.forEach((s) => {
                     if(s !== socket){
